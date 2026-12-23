@@ -12,7 +12,7 @@ EMPTY_RESPONSE = '<srw:searchRetrieveResponse xmlns:srw="http://www.loc.gov/zing
 BOVARY_RESPONSE = """<srw:searchRetrieveResponse xmlns:srw="http://www.loc.gov/zing/srw/">
 <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
            xmlns:dc="http://purl.org/dc/elements/1.1/">
-<dc:identifier>ISBN 2070413117</dc:identifier>
+<dc:identifier>ISBN 207041311X</dc:identifier>
 <dc:title>Madame Bovary : moeurs de province / Gustave Flaubert</dc:title>
 <dc:creator>Flaubert, Gustave (1821-1880). Auteur du texte</dc:creator>
 <dc:publisher>Gallimard (Paris)</dc:publisher>
