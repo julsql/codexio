@@ -85,6 +85,8 @@ The API needs the header `Authorization: Bearer <token>` (the token of your coll
 curl -H "Authorization: Bearer <token>" https://codexio.julsql.fr/infos/<isbn>/
 ```
 
+Provider selection and caching: [docs/api.md](docs/api.md).
+
 ## Tests
 
 With the local database running and `src/config/.env` in place:
@@ -100,3 +102,5 @@ Some tests call the real Google APIs and provider websites: they need credential
 
 A push to `main` builds the image, pushes it to GHCR and **redeploys production** on k3s (manifests in
 [`k3s-manifests`](https://github.com/julsql/k3s-manifests)).
+
+Database upgrade and server permissions: [docs/operations.md](docs/operations.md).
