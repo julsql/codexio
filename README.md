@@ -49,15 +49,10 @@ My comics collection website: a Django project that displays my collection of co
 
 ## App structure
 
-- [static/](src/main/static): files used by the website (images, documents, CSS, JavaScript…)
-- [templates/](src/main/core/infrastructure/interface_adapters/templates): the main HTML templates
-- [core/](src/main/core): the core of the project, using a hexagonal architecture:
-    - application: application use cases (business logic orchestration)
-    - domain: models, business rules, interfaces
-    - infrastructure: adapters for APIs, database, file system, views
-- [clean_data/](src/main/clean_data): scripts to clean the data
-- [config/](src/config): Django settings files (urls, wsgi, settings)
-- [manage.py](src/manage.py): the main file that runs the website
+- [src/main/core/](src/main/core): business code, hexagonal architecture (application, domain, infrastructure; the HTML templates are in [interface_adapters/templates](src/main/core/infrastructure/interface_adapters/templates))
+- [src/main/static/](src/main/static): website assets (images, documents, CSS, JavaScript…)
+- [src/main/clean_data/](src/main/clean_data): data cleaning scripts
+- [src/config/](src/config): Django configuration (settings, URLs, WSGI)
 
 ## Prerequisites
 
